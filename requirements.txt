@@ -1,0 +1,25 @@
+# CreditNLP v2 Dependencies
+
+# Core ML
+torch>=2.0.0
+transformers>=4.36.0
+peft>=0.7.0
+bitsandbytes>=0.41.0  # For 4-bit quantization (QLoRA)
+datasets>=2.16.0
+accelerate>=0.25.0
+
+# Spark
+pyspark>=3.5.0
+
+# Observability
+mlflow>=2.9.0
+
+# Utilities
+numpy>=1.24.0
+pandas>=2.0.0
+tqdm>=4.66.0
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Testing
+pytest>=7.0.0
